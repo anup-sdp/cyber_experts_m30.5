@@ -1,0 +1,29 @@
+module 30.5 practice (react single page) notes:
+app: hire cyber security team
+json file source: https://github.com/phitronio/SDT-Django/blob/main/experts.json
+----
+in cmd:
+npm create vite@latest
+project name: cyber_experts_m30.5
+>>React
+>>JavaScript
+--
+cd cyber_experts_m30.5
+npm install
+code .
+npm run dev
+--
+npm install tailwindcss @tailwindcss/vite
+in vite.config.js add tailwind
+add @import "tailwindcss"; in css file which main.jsx imports
+--
+add codes
+
+==========
+github:
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/anup-sdp/sdp-drf-library_mgmt.git
+git push -u origin main
